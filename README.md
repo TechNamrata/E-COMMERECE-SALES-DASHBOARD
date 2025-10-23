@@ -64,7 +64,7 @@ To explore the dashboard and data model:
 1.  **Upload Files:** Ensure you upload the `DASHBOARD PREVIEW.png`, `Details.csv`, `Orders (1).csv`, and `E-COMMERCE DASHBOARD.pbix` files to your GitHub repository.
 2.  **Clone the repository:**
     ```bash
-    git clone [Your Repository URL]
+    git clone [https://github.com/TechNamrata/E-COMMERECE-SALES-DASHBOARD.git]
     ```
 3.  **Install Power BI Desktop:** Ensure you have the latest version of [Power BI Desktop](https://powerbi.microsoft.com/en-us/downloads/) installed.
 4.  **Open the Project:** Double-click the `E-COMMERCE DASHBOARD.pbix` file. Power BI will load the data model and the interactive dashboard.
